@@ -20,7 +20,7 @@ keywords:
   - opinion groups
   - open data
 references:
-  - type: dataset
+  - type: data
     title: "openData: Polis conversation data"
     authors:
       - name: "The Computational Democracy Project"
