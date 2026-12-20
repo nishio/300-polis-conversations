@@ -1,0 +1,16 @@
+Copyright (c) 2026 NISHIO Hirokazu
+
+Except where noted below, the contents of this repository made by its authors
+(the catalog and provenance tables, the cleaned tables, the computed results,
+the scripts, and the documentation) are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Third-party content is not covered by this license:
+
+- Votes, statement texts and conversation titles were written or cast by the
+  organizers and participants of each Polis conversation. See "License and
+  rights" in README.md (in Japanese, "ライセンスと権利" in README_ja.md).
+- The 20 conversations taken from compdemocracy/openData are licensed under
+  CC BY 4.0 by The Computational Democracy Project; keep the attribution given
+  in the `attribution` column of sources.csv.

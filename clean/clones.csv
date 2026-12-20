@@ -1,0 +1,20 @@
+conv_a,report_a,comments_a,votes_a,topic_a,conv_b,report_b,comments_b,votes_b,topic_b,shared,jaccard,share_of_smaller
+2vkxcncppn,r2hswm7mnmhkksjm8nhmf,1041,133235,Energie,5twd2jsnfk,r6bjnn8aedfakdkmndyfb,522,61936,Produktion und Konsum,36,0.024,0.069
+5twd2jsnfk,r6bjnn8aedfakdkmndyfb,522,61936,Produktion und Konsum,7z7ejpbmv5,r6rxwkj9fhdptf5bcax8b,612,80208,Wohnen,27,0.024,0.052
+2vkxcncppn,r2hswm7mnmhkksjm8nhmf,1041,133235,Energie,7z7ejpbmv5,r6rxwkj9fhdptf5bcax8b,612,80208,Wohnen,31,0.019,0.051
+5twd2jsnfk,r6bjnn8aedfakdkmndyfb,522,61936,Produktion und Konsum,9xnndurbfm,r7vainaazccymnjcfhbef,1452,270366,Ernährung und Landnutzung,34,0.018,0.065
+3akt5cdsfk,r3rwrinr5udrzwkvxtdkj,1399,39130,Help us pick rules for our AI chatbot! 7/7,5fhwbnabmh,r8awmpstve7whdurun25z,203,4391,Help us pick rules for our AI chatbot!,26,0.017,0.128
+7z7ejpbmv5,r6rxwkj9fhdptf5bcax8b,612,80208,Wohnen,9xnndurbfm,r7vainaazccymnjcfhbef,1452,270366,Ernährung und Landnutzung,35,0.017,0.057
+2vkxcncppn,r2hswm7mnmhkksjm8nhmf,1041,133235,Energie,5tzfrp5eaa,r5bbmenm6nt3nnmf9dpvk,2138,307778,Mobilität,41,0.013,0.039
+5twd2jsnfk,r6bjnn8aedfakdkmndyfb,522,61936,Produktion und Konsum,5tzfrp5eaa,r5bbmenm6nt3nnmf9dpvk,2138,307778,Mobilität,34,0.013,0.065
+2jztymipfp,r2jzd3tjbzjppnnmx3x4m,5416,225847,,3weahjnwjm,r9k7us4bnttfmfr9czfa5,5476,151672,,106,0.01,0.02
+2vkxcncppn,r2hswm7mnmhkksjm8nhmf,1041,133235,Energie,9xnndurbfm,r7vainaazccymnjcfhbef,1452,270366,Ernährung und Landnutzung,25,0.01,0.024
+5tzfrp5eaa,r5bbmenm6nt3nnmf9dpvk,2138,307778,Mobilität,9xnndurbfm,r7vainaazccymnjcfhbef,1452,270366,Ernährung und Landnutzung,34,0.01,0.023
+5tzfrp5eaa,r5bbmenm6nt3nnmf9dpvk,2138,307778,Mobilität,7z7ejpbmv5,r6rxwkj9fhdptf5bcax8b,612,80208,Wohnen,25,0.009,0.041
+2jztymipfp,r2jzd3tjbzjppnnmx3x4m,5416,225847,,69hm3zfanb,r4zhhxpdu7hdxhnhfxiva,8993,400078,,121,0.008,0.022
+2jztymipfp,r2jzd3tjbzjppnnmx3x4m,5416,225847,,3akt5cdsfk,r3rwrinr5udrzwkvxtdkj,1399,39130,Help us pick rules for our AI chatbot! 7/7,24,0.004,0.017
+2jztymipfp,r2jzd3tjbzjppnnmx3x4m,5416,225847,,8veunxnctm,r4vntvaskarhuw2wvannf,487,22600,Aquarena outdoor area poll,21,0.004,0.043
+3akt5cdsfk,r3rwrinr5udrzwkvxtdkj,1399,39130,Help us pick rules for our AI chatbot! 7/7,3weahjnwjm,r9k7us4bnttfmfr9czfa5,5476,151672,,26,0.004,0.019
+3weahjnwjm,r9k7us4bnttfmfr9czfa5,5476,151672,,69hm3zfanb,r4zhhxpdu7hdxhnhfxiva,8993,400078,,60,0.004,0.011
+3akt5cdsfk,r3rwrinr5udrzwkvxtdkj,1399,39130,Help us pick rules for our AI chatbot! 7/7,69hm3zfanb,r4zhhxpdu7hdxhnhfxiva,8993,400078,,27,0.003,0.019
+3weahjnwjm,r9k7us4bnttfmfr9czfa5,5476,151672,,8veunxnctm,r4vntvaskarhuw2wvannf,487,22600,Aquarena outdoor area poll,20,0.003,0.041

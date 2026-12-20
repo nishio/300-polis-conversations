@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "300 Polis Conversations: what 300 public Polis conversations tell us"
+type: dataset
+authors:
+  - family-names: Nishio
+    given-names: Hirokazu
+repository-code: "https://github.com/nishio/300-polis-conversations"
+license: CC-BY-4.0
+date-released: "2026-12-20"
+abstract: >-
+  Public Polis conversations found through the Wayback Machine, Common Crawl and
+  GitHub code search and collected on 2026-11-19 (300 conversations, 77,483
+  statements, 8,370,973 votes), with analyses across conversations and the
+  scripts to re-fetch and verify the data.
+keywords:
+  - Polis
+  - deliberation
+  - bridging
+  - opinion groups
+  - open data
+references:
+  - type: dataset
+    title: "openData: Polis conversation data"
+    authors:
+      - name: "The Computational Democracy Project"
+    repository-code: "https://github.com/compdemocracy/openData"
+    license: CC-BY-4.0
