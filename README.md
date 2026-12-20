@@ -102,6 +102,8 @@ Everything above can be re-checked from this repository alone. It contains the 3
 
 #### Loading the data
 
+The four tables are also on Hugging Face as Parquet files, ready for `load_dataset`: [nishiohirokazu/300-polis-conversations](https://huggingface.co/datasets/nishiohirokazu/300-polis-conversations).
+
 ```python
 import pandas as pd
 

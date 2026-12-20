@@ -102,6 +102,8 @@
 
 #### 読み込み方
 
+4 つの表は、Hugging Face にも Parquet で置いています（`load_dataset` で読めます）：[nishiohirokazu/300-polis-conversations](https://huggingface.co/datasets/nishiohirokazu/300-polis-conversations)。
+
 ```python
 import pandas as pd
 

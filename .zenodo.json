@@ -1,0 +1,13 @@
+{
+  "upload_type": "dataset",
+  "title": "300 Polis Conversations: what 300 public Polis conversations tell us",
+  "creators": [
+    {"name": "Nishio, Hirokazu"}
+  ],
+  "description": "<p>Public Polis conversations found through the Wayback Machine, Common Crawl and GitHub code search and collected on 2026-11-19 (300 conversations, 77,483 statements, 8,370,973 votes), with analyses across conversations and the scripts to re-fetch and verify the data.</p>",
+  "license": "cc-by-4.0",
+  "keywords": ["Polis", "deliberation", "bridging", "opinion groups", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/compdemocracy/openData", "relation": "isDerivedFrom", "resource_type": "dataset", "scheme": "url"}
+  ]
+}
