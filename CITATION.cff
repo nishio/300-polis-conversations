@@ -6,6 +6,14 @@ authors:
   - family-names: Nishio
     given-names: Hirokazu
 repository-code: "https://github.com/nishio/300-polis-conversations"
+doi: 10.5281/zenodo.25445518
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25445518
+    description: All versions (resolves to the latest)
+  - type: doi
+    value: 10.5281/zenodo.25445821
+    description: v1.0.0
 license: CC-BY-4.0
 date-released: "2026-12-20"
 abstract: >-

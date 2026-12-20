@@ -158,7 +158,9 @@ openData cases are fixed releases, so the check is for pol.is exports. `differs`
 
 Please cite this repository as follows (GitHub's "Cite this repository" also gives BibTeX and other formats from `CITATION.cff`).
 
-> NISHIO Hirokazu. *300 Polis Conversations: what 300 public Polis conversations tell us* (data snapshot 2026-11-19). https://github.com/nishio/300-polis-conversations
+> NISHIO Hirokazu. *300 Polis Conversations: what 300 public Polis conversations tell us* (v1.0.0, data snapshot 2026-11-19). Zenodo. https://doi.org/10.5281/zenodo.25445821
+
+The DOI above is for v1.0.0. To refer to the latest version, use https://doi.org/10.5281/zenodo.25445518 .
 
 When you use conversations from openData, also give openData's attribution (the `attribution` column of `sources.csv`).
 

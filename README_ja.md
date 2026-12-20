@@ -158,7 +158,9 @@ openData の会話は配布が固定されているので、確かめる対象�
 
 この repo を使ったときは、次のように引用してください（GitHub の画面の「Cite this repository」からも、`CITATION.cff` の中身を BibTeX などの形で取れます）。
 
-> NISHIO Hirokazu. *300 Polis Conversations: what 300 public Polis conversations tell us* (data snapshot 2026-11-19). https://github.com/nishio/300-polis-conversations
+> NISHIO Hirokazu. *300 Polis Conversations: what 300 public Polis conversations tell us* (v1.0.0, data snapshot 2026-11-19). Zenodo. https://doi.org/10.5281/zenodo.25445821
+
+上の DOI は v1.0.0 のものです。いつも最新の版を指すときは https://doi.org/10.5281/zenodo.25445518 を使ってください。
 
 openData から入れた会話を使うときは、あわせて openData の帰属表示（`sources.csv` の `attribution`）も書いてください。
 
