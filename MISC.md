@@ -10,7 +10,7 @@ Things we noticed while counting that are interesting but not central to the [RE
 
 - Polis records every vote it receives without checking for duplicates. In the Polis source code ([compdemocracy/polis](https://github.com/compdemocracy/polis)), the `votes` table has no uniqueness constraint ("not enforcing uniqueness, save complete history"), and the older participation client lets a vote button be pressed again before the first vote is saved. Polis does not show a statement again once a person has voted on it (a pass counts as a vote), and a screen for changing votes existed only briefly in 2017.
 - In 94.8% of these pairs the first and last votes are the same, and 92.3% repeat within a minute of the first vote. Most are probably double clicks or resends rather than changes of mind (an inference; we did not trace each case).
-- Pairs whose vote changed are 4,538, 0.06% of all pairs.
+- In 4,538 pairs, 0.06% of all pairs, the first and last votes differ. Pairs that changed in between but ended on the same vote as the first are not counted here.
 - When counting, use the last vote per (voter, statement). Polis's matrix export (`participant-votes.csv`) reads the rows without ordering them by time, so its cell is not always the last vote.
 
 ## Two approved statements whose texts are left out
